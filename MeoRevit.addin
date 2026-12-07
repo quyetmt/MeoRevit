@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Name>Chọn Cột &amp; Dầm</Name>
+    <Assembly>MeoRevit.dll</Assembly>
+    <AddInId>3A7C9E21-5B4D-4F86-9A1E-C2D8B6F04E13</AddInId>
+    <FullClassName>MeoRevit.ChonCotDamCommand</FullClassName>
+    <Text>Chọn Cột &amp; Dầm</Text>
+    <Description>Quét chọn vùng, chỉ Cột kết cấu và Dầm được chọn (ISelectionFilter)</Description>
+    <VendorId>MeoRevitQT</VendorId>
+    <VendorDescription>Mẹo Revit &amp; BIM Quyết Trần</VendorDescription>
+  </AddIn>
+</RevitAddIns>

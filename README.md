@@ -4,7 +4,11 @@ A small Revit 2027 external command: drag a selection window and **only Structur
 
 Add-in Revit 2027: quét chọn vùng, chỉ cột kết cấu và dầm được chọn.
 
-The source code for this add-in will be added soon.
+Source files in this repository:
+
+- `ChonCotDamCommand.cs` — `CotDamFilter` and the `ChonCotDamCommand` external command
+- `MeoRevit.csproj` — SDK-style project targeting `net10.0-windows` (x64) for Revit 2027
+- `MeoRevit.addin` — Revit 2027 manifest for External Tools
 
 ## How it works
 
@@ -20,11 +24,17 @@ The source code for this add-in will be added soon.
 
 ## Build
 
+The project targets `net10.0-windows` and, by default, references the Revit 2027 API from `C:\Program Files\Autodesk\Revit 2027\`.
+
 ```
 dotnet build -c Release
 ```
 
-If Revit is not in the default folder, pass it in: `dotnet build -c Release -p:RevitDir="<Revit 2027 folder>\\"`
+If Revit is not in that folder, pass the install directory (including the trailing backslash):
+
+```
+dotnet build -c Release -p:RevitDir="C:\Path\To\Revit 2027\"
+```
 
 ## Install
 
