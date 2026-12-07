@@ -1,0 +1,53 @@
+# MeoRevit – Chọn Cột & Dầm (Revit 2027 add-in)
+
+A small Revit 2027 external command: drag a selection window and **only Structural Columns and Structural Framing (beams)** get selected. Everything else in the window is ignored.
+
+Add-in Revit 2027: quét chọn vùng, chỉ cột kết cấu và dầm được chọn.
+
+The source code for this add-in will be added soon.
+
+## How it works
+
+- `CotDamFilter` implements `ISelectionFilter` and allows only `OST_StructuralColumns` and `OST_StructuralFraming`.
+- `ChonCotDamCommand` (`IExternalCommand`, `TransactionMode.ReadOnly`) calls `Selection.PickObjects` with that filter, then sets the picked elements as the current selection and shows the count.
+- ESC / Cancel returns `Result.Cancelled`.
+
+## Requirements
+
+- Autodesk Revit 2027 (runs on .NET 10)
+- .NET 10 SDK, C#; Visual Studio 2026 or `dotnet build`
+- References: `RevitAPI.dll`, `RevitAPIUI.dll` from the Revit 2027 install folder (Copy Local = false)
+
+## Build
+
+```
+dotnet build -c Release
+```
+
+If Revit is not in the default folder, pass it in: `dotnet build -c Release -p:RevitDir="<Revit 2027 folder>\\"`
+
+## Install
+
+1. Copy `MeoRevit.dll` to a folder of your choice.
+2. Put `MeoRevit.addin` in `%AppData%\Autodesk\Revit\Addins\2027\` and set `<Assembly>` to the full path of `MeoRevit.dll`.
+3. Start Revit 2027 → Add-Ins → External Tools → **Chọn Cột & Dầm**.
+
+## Showcase
+
+Public work and Revit tips from Quyết Trần:
+
+- [X profile](https://x.com/quyetmt2806)
+- [Grok for Builders application post](https://x.com/quyetmt2806/status/2129567975044727126)
+- Revit reels on X:
+  - [AI in Revit 2027: Autodesk Assistant](https://x.com/quyetmt2806/status/2129453831947788693)
+  - [Building a column schedule with Autodesk Assistant](https://x.com/quyetmt2806/status/2129453819343814990)
+  - [Revit 2027 rebar tools for curved structures](https://x.com/quyetmt2806/status/2127037892853711046)
+- Facebook Page: [Mẹo Revit & BIM Quyết Trần](https://www.facebook.com/1382418294953686)
+
+## About
+
+Made by Quyết Trần (Mẹo Revit & BIM Quyết Trần) for Revit API tutorials. Revit 2027 add-ins are written in C# on .NET 10 with the Revit 2027 API, using Visual Studio 2026 and with help from Grok Bot. Related work includes Revit model checking and Vietnamese Revit tips.
+
+## License
+
+MIT
