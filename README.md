@@ -54,6 +54,19 @@ Public work and Revit tips from Quyết Trần:
   - [Revit 2027 rebar tools for curved structures](https://x.com/quyetmt2806/status/2127037892853711046)
 - Facebook Page: [Mẹo Revit & BIM Quyết Trần](https://www.facebook.com/1382418294953686)
 
+## More add-ins
+
+- [WpfControlLibrary202506](https://github.com/quyetmt/WpfControlLibrary202506) — Revit 2022–2027 drawing, layout, and modeling tools, plus a modeless WPF + MVVM template.
+- [ARC_2026](https://github.com/quyetmt/ARC_2026) — ARC MCP, a Revit 2022–2027 add-in that connects Revit to AI apps over MCP, plus a WPF + MVVM add-in template.
+
+## Earlier work
+
+- [NewAddin-Revit](https://github.com/quyetmt/NewAddin-Revit) — an early Revit 2020 WPF add-in exercise (a source-only public copy).
+
+## What's next
+
+Quyết Trần plans to build more BIM workflows with Grok Bot (Revit 2027 add-ins, model checking, and automation) and to use them for demos on US construction projects. He is applying to Grok for Builders for the usage this work needs.
+
 ## About
 
 Made by Quyết Trần (Mẹo Revit & BIM Quyết Trần) for Revit API tutorials. Revit 2027 add-ins are written in C# on .NET 10 with the Revit 2027 API, using Visual Studio 2026 and with help from Grok Bot. Related work includes Revit model checking and Vietnamese Revit tips.
