@@ -54,6 +54,15 @@ Public work and Revit tips from Quyết Trần:
   - [Revit 2027 rebar tools for curved structures](https://x.com/quyetmt2806/status/2127037892853711046)
 - Facebook Page: [Mẹo Revit & BIM Quyết Trần](https://www.facebook.com/1382418294953686)
 
+## Latest videos
+
+Revit + AI (Grok Bot) demos on a drilled pier and rebar model, English AI voiceover:
+
+- [Presentation: full workflow, from design PDFs to a checked shop sheet](https://x.com/quyetmt2806/status/2129829557079302440) (X, 3:05)
+- [Summary: design PDFs to shop drawings in one workflow](https://x.com/quyetmt2806/status/2129820738110558281) (X, 2:57)
+- Vietnamese-voice version: [Facebook reel](https://www.facebook.com/reel/4615886878680459/)
+- Facebook Page: [Mẹo Revit & BIM Quyết Trần](https://www.facebook.com/1382418294953686)
+
 ## More add-ins
 
 - [WpfControlLibrary202506](https://github.com/quyetmt/WpfControlLibrary202506) — Revit 2022–2027 drawing, layout, and modeling tools, plus a modeless WPF + MVVM template.
